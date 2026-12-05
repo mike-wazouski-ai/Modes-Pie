@@ -95,7 +95,4 @@ Switching the mode takes effect immediately. It changes which keymap items are a
 | `add_keymaps()` | Registers the Tab keymap entries and applies the active mode. |
 
 ---
-
-## Credits
-
-- **License:** Not specified in the source code.
+Creative Editor: FatCat
